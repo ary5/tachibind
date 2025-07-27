@@ -4,3 +4,4 @@ downloads/
 quick_downloads/
 *.pyc
 *.DS_Store
+src/tachibind.egg-info/
