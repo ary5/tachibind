@@ -19,3 +19,4 @@ pip install -r requirements.txt  # or: pip install requests beautifulsoup4 Pillo
 # Edit mangas.json (title → url, selectors, start_at)
 python quick_dl.py 'Berserk' 3  # grab 3 chapters from your restart
 ```
+```
