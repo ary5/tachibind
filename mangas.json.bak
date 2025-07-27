@@ -1,0 +1,219 @@
+{
+  "Amano Megumi wa Sukidarake!": {
+    "selector_link": "a[href*='/chapter-']",
+    "selector_img": "img",
+    "img_attrib": "src",
+    "start_at": 66,
+    "url": "https://mangapill.com/manga/224/amano-megumi-wa-suki-darake"
+  },
+  "Ane Naru Mono": {
+    "selector_link": "li.a-h a, a.chapter-name, .chapter-list a, .chapters__list a, a[href^='/chapters/']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src",
+    "start_at": 17,
+    "url": "https://mangapill.com/manga/247/ane-naru-mono"
+  },
+  "Asoko de Hataraku Musubu-san": {
+    "selector_link": "li.a-h a, a.chapter-name, .chapter-list a, .chapters__list a, a[href^='/chapters/']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src",
+    "start_at": 41,
+    "url": "https://mangapill.com/manga/6171/asoko-de-hataraku-musubu-san"
+  },
+  "Berserk": {
+    "selector_link": "li.a-h a, a.chapter-name, .chapter-list a, .chapters__list a, a[href^='/chapters/']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src",
+    "start_at": 152,
+    "url": "https://mangapill.com/manga/1/berserk"
+  },
+  "Bijin Onna Joushi Takizawa-san": {
+    "selector_link": "li.a-h a, a.chapter-name, .chapter-list a, .chapters__list a, a[href^='/chapters/']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src",
+    "start_at": 112,
+    "url": "https://mangapill.com/manga/5414/bijin-onna-joushi-takizawa-san"
+  },
+  "Blush-DC: Hi♥mitsu": {
+    "selector_link": "li.a-h a, a.chapter-name, .chapter-list a, .chapters__list a, a[href^='/chapters/']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src",
+    "start_at": 39,
+    "url": "https://comick.io/comic/blush-dc-himitsu"
+  },
+  "Chi no Wadachi": {
+    "selector_link": "li.a-h a, a.chapter-name, .chapter-list a, .chapters__list a, a[href^='/chapters/']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src",
+    "start_at": 116,
+    "url": "https://mangapill.com/manga/738/chi-no-wadachi"
+  },
+  "Chi no Wadachi (Blood on the Tracks)": {
+    "url": "https://mangapill.com/manga/738/chi-no-wadachi",
+    "start_at": 116,
+    "selector_link": "li.a-h a, a.chapter-name, .chapter-list a, .chapters__list a, a[href^='/chapters/']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src"
+  },
+  "Chichi Chichi": {
+    "selector_link": "li.a-h a, a.chapter-name, .chapter-list a, .chapters__list a, a[href^='/chapters/']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src",
+    "start_at": 31,
+    "url": "https://mangapill.com/manga/740/chichi-to-hige-gorira-to-watashi"
+  },
+  "Choujin X": {
+    "selector_link": "li.a-h a, a.chapter-name, .chapter-list a, .chapters__list a, a[href^='/chapters/']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src",
+    "start_at": 2,
+    "url": "https://mangapill.com/manga/5454/choujin-x"
+  },
+  "Dame na Kanojo wa Amaetai": {
+    "selector_link": "li.a-h a, a.chapter-name, .chapter-list a, .chapters__list a, a[href^='/chapters/']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src",
+    "start_at": 1,
+    "url": "https://mangapill.com/manga/896/dame-na-watashi-ni-koishite-kudasai"
+  },
+  "Danshi Koukousei wo Yashinaitai Oneesan no Hanashi": {
+    "selector_link": "li.a-h a, a.chapter-name, .chapter-list a, .chapters__list a, a[href^='/chapters/']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src",
+    "start_at": 211,
+    "url": "https://mangapill.com/manga/5477/danshi-koukousei-wo-yashinaitai-oneesan-no-hanashi"
+  },
+  "Dead Tube": {
+    "selector_link": "li.a-h a, a.chapter-name, .chapter-list a, .chapters__list a, a[href^='/chapters/']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src",
+    "start_at": 62,
+    "url": "https://mangapill.com/manga/927/dead-tube"
+  },
+  "Domestic na Kanojo": {
+    "selector_link": "li.a-h a, a.chapter-name, .chapter-list a, .chapters__list a, a[href^='/chapters/']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src",
+    "start_at": 260,
+    "url": "https://mangapill.com/manga/1026/domestic-na-kanojo"
+  },
+  "Domestic na Kanojo (Domestic Girlfriend)": {
+    "url": "https://mangapill.com/manga/1026/domestic-na-kanojo",
+    "start_at": 260,
+    "selector_link": "li.a-h a, a.chapter-name, .chapter-list a, .chapters__list a, a[href^='/chapters/']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src"
+  },
+  "Fuufu Ijou, Koibito Miman.": {
+    "selector_link": "li.a-h a, a.chapter-name, .chapter-list a, .chapters__list a, a[href^='/chapters/']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src",
+    "start_at": 35,
+    "url": "https://mangapill.com/manga/1296/fuufu-ijou-koibito-miman"
+  },
+  "Gal Gohan": {
+    "selector_link": "li.a-h a, a.chapter-name, .chapter-list a, .chapters__list a, a[href^='/chapters/']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src",
+    "start_at": 58,
+    "url": "https://mangapill.com/manga/1325/gal-gohan"
+  },
+  "Gantz": {
+    "selector_link": "li.a-h a, a.chapter-name, .chapter-list a, .chapters__list a, a[href^='/chapters/']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src",
+    "start_at": 258,
+    "url": "https://mangapill.com/manga/1336/gantz"
+  },
+  "Girls of the Wild's": {
+    "selector_link": "li.a-h a, a.chapter-name, .chapter-list a, .chapters__list a, a[href^='/chapters/']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src",
+    "start_at": 1,
+    "url": "https://mangapill.com/manga/1398/girls-of-the-wild-s"
+  },
+  "Hajimete no Gal": {
+    "selector_link": "li.a-h a, a.chapter-name, .chapter-list a, .chapters__list a, a[href^='/chapters/']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src",
+    "start_at": 125,
+    "url": "https://mangapill.com/manga/1522/hajimete-no-gal"
+  },
+  "Hige wo Soru. Soshite Joshikousei wo Hirou.": {
+    "selector_link": "li.a-h a, a.chapter-name, .chapter-list a, .chapters__list a, a[href^='/chapters/']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src",
+    "start_at": 26,
+    "url": "https://mangapill.com/manga/1696/hige-wo-soru-soshite-joshikousei-wo-hirou"
+  },
+  "Hitomi-chan wa Hitomishiri": {
+    "selector_link": "li.a-h a, a.chapter-name, .chapter-list a, .chapters__list a, a[href^='/chapters/']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src",
+    "start_at": 42,
+    "url": "https://mangapill.com/manga/1751/hitomi-chan-wa-hito-mishiri"
+  },
+  "Hitomi-chan wa Hitomishiri (Hitomi-Chan Is Shy With Strangers)": {
+    "url": "https://mangapill.com/manga/1751/hitomi-chan-wa-hito-mishiri",
+    "start_at": 42,
+    "selector_link": "li.a-h a, a.chapter-name, .chapter-list a, .chapters__list a, a[href^='/chapters/']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src"
+  },
+  "Hokenshitsu no Otaku Oneesan wa Suki desu ka?": {
+    "selector_link": "li.a-h a, a.chapter-name, .chapter-list a, .chapters__list a, a[href^='/chapters/']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src",
+    "start_at": 1,
+    "url": "https://mangapill.com/manga/1764/hokenshitsu-no-otaku-onee-san-wa-suki-desu-ka"
+  },
+  "Idol to Wotaku no Risou no Kankei": {
+    "selector_link": "li.a-h a, a.chapter-name, .chapter-list a, .chapters__list a, a[href^='/chapters/']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src",
+    "start_at": 90,
+    "url": "https://mangapill.com/manga/1883/idol-na-kanojo-to-wotaku-na-boku-to"
+  },
+  "Itou-san": {
+    "selector_link": "li.a-h a, a.chapter-name, .chapter-list a, .chapters__list a, a[href^='/chapters/']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src",
+    "start_at": 1,
+    "url": "https://mangapill.com/manga/5206/itou-junji-kyoufu-manga-collection-16-frankenstein"
+  },
+  "JoJo no Kimyou na Bouken Part 9: The JoJoLands": {
+    "selector_link": "li.a-h a, a.chapter-name, .chapter-list a, .chapters__list a, a[href^='/chapters/']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src",
+    "start_at": 1,
+    "url": "https://mangapill.com/manga/7076/jojo-no-kimyou-na-bouken-part-9-the-jojolands"
+  },
+  "Kakkou no Iinazuke": {
+    "selector_link": "li.a-h a, a.chapter-name, .chapter-list a, .chapters__list a, a[href^='/chapters/']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src",
+    "start_at": 95,
+    "url": "https://mangapill.com/manga/2143/kakkou-no-iinazuke"
+  },
+  "Kakkou no Iinazuke (A Couple of Cuckoos)": {
+    "url": "https://mangapill.com/manga/2143/kakkou-no-iinazuke",
+    "start_at": 95,
+    "selector_link": "li.a-h a, a.chapter-name, .chapter-list a, .chapters__list a, a[href^='/chapters/']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src"
+  },
+  "Komi-san wa, Comyushou desu.": {
+    "url": "https://mangapill.com/manga/2431/komi-san-wa-comyushou-desu",
+    "selector_link": "li.a-h a, a.chapter-name, .chapter-list a, .chapters__list a, a[href^='/chapters/']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src",
+    "start_at": 318
+  },
+  "Tonikaku Kawaii": {
+    "url": "https://mangapill.com/manga/4554/tonikaku-kawaii",
+    "selector_link": "li.a-h a, a.chapter-name, .chapter-list a, .chapters__list a, a[href^='/chapters/']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src",
+    "start_at": 122
+  }
+}

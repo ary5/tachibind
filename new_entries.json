@@ -1,0 +1,92 @@
+{
+  "Komi-san wa, Comyushou desu.": {
+    "url": "https://mangakakalot.to/komi-cant-communicate-287",
+    "selector_link": "a[href*='/chapter-']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src"
+  },
+  "Tonikaku Kawaii": {
+    "url": "https://mangakakalot.to/fly-me-to-the-moon-295",
+    "selector_link": "a[href*='/chapter-']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src"
+  },
+  "Hajimete no Gal": {
+    "url": "https://mangakakalot.to/my-first-gal-8962",
+    "selector_link": "a[href*='/chapter-']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src"
+  },
+  "Kakkou no Iinazuke": {
+    "url": "https://mangakakalot.to/a-couple-of-cuckoos-6376",
+    "selector_link": "a[href*='/chapter-']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src"
+  },
+  "Hitomi-chan wa Hitomishiri": {
+    "url": "https://mangakakalot.to/hitomi-chan-is-shy-with-strangers-4543",
+    "selector_link": "a[href*='/chapter-']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src"
+  },
+  "Idol to Wotaku no Risou no Kankei": {
+    "url": "https://mangakakalot.to/idol-to-otaku-no-risou-no-kankei-42514",
+    "selector_link": "a[href*='/chapter-']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src"
+  },
+  "Hige wo Soru. Soshite Joshikousei wo Hirou.": {
+    "url": "https://mangakakalot.to/i-shaved-then-i-brought-a-high-school-girl-home-2611",
+    "selector_link": "a[href*='/chapter-']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src"
+  },
+  "Choujin X": {
+    "url": "https://mangakakalot.to/choujin-x-50008",
+    "selector_link": "a[href*='/chapter-']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src"
+  },
+  "JoJo no Kimyou na Bouken Part 9: The JoJoLands": {
+    "url": "https://mangakakalot.to/jojo-s-bizarre-adventure-part-9-the-jojolands-25815",
+    "selector_link": "a[href*='/chapter-']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src"
+  },
+  "Gantz": {
+    "url": "https://mangakakalot.to/gantz-461",
+    "selector_link": "a[href*='/chapter-']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src"
+  },
+  "Domestic na Kanojo": {
+    "url": "https://mangakakalot.to/domestic-girlfriend-6056",
+    "selector_link": "a[href*='/chapter-']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src"
+  },
+  "Ane Naru Mono": {
+    "url": "https://mangakakalot.to/the-elder-sister-like-one-2742",
+    "selector_link": "a[href*='/chapter-']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src"
+  },
+  "Amano Megumi wa Sukidarake!": {
+    "url": "https://mangakakalot.to/amano-megumi-wa-sukidarake-9476",
+    "selector_link": "a[href*='/chapter-']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src"
+  },
+  "Girls of the Wild's": {
+    "url": "https://mangakakalot.to/girls-of-the-wilds-1749",
+    "selector_link": "a[href*='/chapter-']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src"
+  },
+  "Bijin Onna Joushi Takizawa-san": {
+    "url": "https://mangakakalot.to/beautiful-female-superior-takizawa-san-7911",
+    "selector_link": "a[href*='/chapter-']",
+    "selector_img": ".container-chapter-reader img",
+    "img_attrib": "src"
+  }
+}
