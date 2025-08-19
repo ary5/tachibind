@@ -20,3 +20,10 @@ pip install -r requirements.txt  # or: pip install requests beautifulsoup4 Pillo
 python quick_dl.py 'Berserk' 3  # grab 3 chapters from your restart
 ```
 ```
+
+## GUI
+Install with GUI extras and run the desktop app:
+
+```bash
+pip install "tachibind[gui]"
+tachibind-gui
